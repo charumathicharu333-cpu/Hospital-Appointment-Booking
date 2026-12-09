@@ -1,0 +1,11 @@
+age,department,status,waiting_time_days
+25,Cardiology,Booked,2
+30,Neurology,Completed,1
+42,Orthopedics,Booked,4
+55,Dermatology,Cancelled,6
+36,Cardiology,Completed,3
+48,Pediatrics,Booked,2
+28,Neurology,Booked,5
+61,Orthopedics,Completed,1
+33,Cardiology,Booked,7
+50,Dermatology,Cancelled,3

@@ -29,4 +29,143 @@ This project also implements NumPy vector calculations for hospital appointment 
 | **Total** | **20** |
 
 All 20 automated tests passed successfully in 0.88 seconds.
-## Day 10 - Exploratory Data Visualizations (Level 10)
+
+---
+
+## 📊 Day 10 – Exploratory Data Visualizations (Level 10)
+
+This project extends the Hospital Appointment Booking System with Exploratory Data Analysis (EDA) and professional data visualizations using Pandas, Matplotlib, and Seaborn.
+
+### Features
+
+- Patient age distribution with histogram and KDE curve.
+- Department-wise appointment distribution.
+- Appointment status distribution.
+- Feature correlation heatmap.
+- Patient age comparison across departments.
+- Automatic chart generation and PNG export.
+- Dataset validation and error handling.
+- Execution time measurement.
+- Automated testing using Pytest.
+- One-command execution using a Windows batch file.
+
+### Generated Visualizations
+
+All charts are automatically saved in the `charts/` folder.
+
+| Visualization | Output File |
+|---|---|
+| Age Distribution | `age_distribution.png` |
+| Department Distribution | `department_distribution.png` |
+| Appointment Status | `status_distribution.png` |
+| Correlation Heatmap | `correlation_heatmap.png` |
+| Age by Department | `age_department_comparison.png` |
+
+### Technologies Used
+
+- Python 3.11
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- SciPy
+- Pytest
+
+### How to Run the Project
+
+**Step 1 – Install dependencies**
+
+```bash
+pip install -r requirements.txt
+```
+
+**Step 2 – Run the complete visualization program**
+
+```bash
+run_project.bat
+```
+
+**Step 3 – Run automated tests**
+
+```bash
+python -m pytest tests -v
+```
+
+### Day 10 Test Results
+
+| Test Module | Passed |
+|---|---:|
+| Hospital Appointment Booking | 10 |
+| NumPy Vector Calculations | 10 |
+| Visualization Tests | 3 |
+| **Total** | **23** |
+
+All 23 automated tests passed successfully.
+
+### Performance
+
+| Metric | Result |
+|---|---|
+| Dataset Records | 10 |
+| Generated Charts | 5 |
+| Latest visualization execution time | 2.140783 seconds |
+| Latest one-command execution time | 2.392275 seconds |
+
+*Execution times may vary depending on the computer.*
+
+### Project Output
+
+Generated chart images are stored in the `charts/` directory.
+
+**Note:** The current dataset contains 10 sample records. Correlations are exploratory illustrations and should not be treated as reliable medical or operational conclusions.
+
+## Day 11 - Scikit-Learn Linear Regression (Level 11)
+
+### Project Objective
+Apply Linear Regression to a Hospital Appointment Booking dataset to predict appointment waiting time in days.
+
+### Technologies
+- Python 3.11
+- Pandas
+- NumPy
+- Scikit-Learn
+- Joblib
+- Pytest
+
+### Dataset
+- 10 demonstration records
+- 4 columns
+- Target: waiting_time_days
+- Waiting-time labels are synthetic.
+
+### Model Performance
+| Metric | Result |
+|---|---:|
+| MSE | 13.9274 |
+| RMSE | 3.7319 |
+| MAE | 3.7018 |
+| R2 Score | -0.5475 |
+| Execution Time | 0.1584 seconds |
+
+Note: Results are from a tiny synthetic dataset and are not suitable for real hospital predictions.
+
+### Security Improvements
+- Input validation
+- Missing-value checks
+- Age range validation
+- Dataset path validation
+- Security audit documentation
+- Patient data privacy considerations
+
+### Automated Testing
+4 regression tests passed.
+
+### Run the Model
+```bash
+python src/regression/linear_regression.py
+```
+
+### Run Tests
+```bash
+python -m pytest tests/regression/ -v
+```

@@ -1,6 +1,27 @@
-﻿__pycache__/
+﻿# Python cache
+__pycache__/
 *.py[cod]
 .pytest_cache/
-.ipynb_checkpoints/
+
+# Virtual environments
 .venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Secrets
 .env
+.env.*
+
+# IDE
+.vscode/
+.idea/
+
+# Temporary files
+*.log
+*.tmp
+
+# Generated machine learning models
+models/*.pkl
