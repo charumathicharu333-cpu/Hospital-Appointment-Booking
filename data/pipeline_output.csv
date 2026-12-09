@@ -1,0 +1,11 @@
+patient_name,age,department,doctor,appointment_date,appointment_time,status
+Priya,25,Cardiology,Dr. Kumar,2099-05-20,09:00,Booked
+Arun,30,Neurology,Dr. Ravi,2099-05-20,09:30,Completed
+Kavya,42,Orthopedics,Dr. Priya,2099-05-20,10:00,Booked
+Ravi,55,Dermatology,Dr. Anu,2099-05-20,10:30,Cancelled
+Meena,36,Cardiology,Dr. Kumar,2099-05-20,11:00,Completed
+Kiran,48,Pediatrics,Dr. Meena,2099-05-20,11:30,Booked
+Divya,28,Neurology,Dr. Ravi,2099-05-20,12:00,Booked
+Rahul,61,Orthopedics,Dr. Priya,2099-05-20,12:30,Completed
+Anu,33,Cardiology,Dr. Kumar,2099-05-20,13:00,Booked
+Vijay,50,Dermatology,Dr. Anu,2099-05-20,13:30,Cancelled
