@@ -120,3 +120,29 @@ It is not validated for real hospital decisions.
 
 
 
+
+
+\## Day 11 Task 2 - Sentiment Classification Security
+
+
+
+\- Uses fictional appointment feedback for educational purposes.
+
+\- Does not require real patient information or protected health information.
+
+\- Rejects empty, whitespace-only, non-string, and oversized feedback.
+
+\- Validates sentiment labels against the allowed categories.
+
+\- Restricts configured file paths to the project directory.
+
+\- Keeps trained `.pkl` model files out of Git.
+
+\- Loads only trusted, locally generated model artifacts. Never load untrusted pickle or Joblib files.
+
+\- Does not use sentiment predictions for medical or clinical decisions.
+
+\- The model achieved 40% accuracy on a small synthetic test split. This is not validated real-world performance.
+
+
+

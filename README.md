@@ -168,4 +168,127 @@ python src/regression/linear_regression.py
 ### Run Tests
 ```bash
 python -m pytest tests/regression/ -v
+
+
 ```
+
+name: Hospital Appointment CI
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+    branches: [main, master]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Run automated tests
+        run: |
+          python -m pytest -v
+
+## Day 11 - Task 2: Sentiment Classification using SVM
+
+### Project Overview
+Implemented a machine learning sentiment classifier for fictional hospital appointment feedback using TF-IDF and Linear Support Vector Machine (SVM).
+
+### Features
+- Classifies feedback into Positive, Negative, and Neutral.
+- Converts text into numerical features using TF-IDF.
+- Uses LinearSVC for classification.
+- Evaluates model using accuracy, precision, recall, and F1-score.
+- Saves the trained model using Joblib.
+- Provides interactive command-line predictions.
+- Validates input text and dataset labels.
+- Includes automated tests for edge cases and invalid inputs.
+
+### Dataset
+- File: `data/sentiment/appointment_feedback.csv`
+- Total records: 60
+- Positive: 20
+- Negative: 20
+- Neutral: 20
+
+The dataset contains fictional examples created for educational purposes.
+
+### Model Evaluation
+- Algorithm: Linear Support Vector Machine
+- Feature extraction: TF-IDF
+- Training records: 45
+- Testing records: 15
+- Test accuracy: 40%
+
+**Limitation:** The dataset is small and synthetic. The evaluation score is not evidence of real-world performance. More diverse, independently labelled feedback is required before practical use.
+
+### Run the Sentiment Classifier
+
+Train the model:
+
+```bash
+python -m src.sentiment.train
+```
+
+Start interactive predictions:
+
+```bash
+python -m src.sentiment.predict
+```
+
+Run sentiment tests:
+
+```bash
+python -m pytest tests/sentiment -v
+```
+
+Run all project tests:
+
+```bash
+python -m pytest -v
+```
+
+### Project Structure
+
+```text
+config/
+    sentiment_settings.json
+
+data/
+    sentiment/
+        appointment_feedback.csv
+
+src/
+    sentiment/
+        __init__.py
+        train.py
+        predict.py
+
+tests/
+    sentiment/
+        __init__.py
+        test_sentiment.py
+
+create_sentiment_dataset.py
+```
+
+### Security and Privacy
+- Uses fictional feedback only.
+- Rejects empty and oversized text.
+- Validates sentiment labels.
+- Restricts configured file paths to the project directory.
+- Keeps the trained model artifact out of Git.
+- Does not use feedback for medical decisions.

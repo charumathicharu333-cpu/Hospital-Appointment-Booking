@@ -1,0 +1,61 @@
+feedback,sentiment
+The doctor was very kind and helpful.,Positive
+The appointment started on time.,Positive
+The booking process was simple and easy.,Positive
+The hospital staff were friendly.,Positive
+I received excellent service.,Positive
+The doctor explained everything clearly.,Positive
+The waiting time was very short.,Positive
+The appointment experience was wonderful.,Positive
+The reception staff were very supportive.,Positive
+Booking an appointment was quick.,Positive
+The doctor listened carefully to my concerns.,Positive
+The hospital service was excellent.,Positive
+I am happy with the appointment.,Positive
+The staff handled everything professionally.,Positive
+The appointment was smooth and comfortable.,Positive
+The doctor was patient and understanding.,Positive
+The booking confirmation arrived quickly.,Positive
+The consultation was very helpful.,Positive
+The hospital environment was clean.,Positive
+Overall I had a great experience.,Positive
+The doctor arrived very late.,Negative
+I waited for a very long time.,Negative
+The booking process was confusing.,Negative
+The staff were rude and unhelpful.,Negative
+The appointment was cancelled without notice.,Negative
+The service was extremely poor.,Negative
+Nobody answered my booking questions.,Negative
+The waiting time was unacceptable.,Negative
+The reception staff were not helpful.,Negative
+My appointment details were incorrect.,Negative
+The doctor did not listen to my concerns.,Negative
+The hospital service was disappointing.,Negative
+I am unhappy with the appointment.,Negative
+The booking system was difficult to use.,Negative
+The consultation felt rushed.,Negative
+The staff provided incorrect information.,Negative
+My appointment confirmation was delayed.,Negative
+The overall experience was terrible.,Negative
+I had to reschedule because of poor communication.,Negative
+The appointment management was frustrating.,Negative
+My appointment is scheduled for Monday.,Neutral
+The doctor works in the general department.,Neutral
+I booked an appointment for tomorrow.,Neutral
+The consultation lasted twenty minutes.,Neutral
+My appointment details are available online.,Neutral
+The hospital has several departments.,Neutral
+The appointment was scheduled at ten AM.,Neutral
+I received an appointment reference number.,Neutral
+The doctor is available in the afternoon.,Neutral
+My booking is currently confirmed.,Neutral
+The consultation is scheduled for next week.,Neutral
+The appointment date is unchanged.,Neutral
+I checked the hospital appointment details.,Neutral
+The booking contains the department information.,Neutral
+The doctor has an available time slot.,Neutral
+My appointment is listed in the system.,Neutral
+The hospital sent an appointment reminder.,Neutral
+The consultation is scheduled in room five.,Neutral
+I updated my appointment date.,Neutral
+The booking information is displayed online.,Neutral
