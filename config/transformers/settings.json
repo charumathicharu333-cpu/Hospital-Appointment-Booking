@@ -1,0 +1,10 @@
+{
+    "model_name": "google/flan-t5-small",
+    "pipeline_task": "text2text-generation",
+    "max_input_length": 512,
+    "max_new_tokens": 100,
+    "do_sample": false,
+    "device": -1,
+    "cache_dir": "E:/huggingface-cache",
+    "model_timeout_seconds": 300
+}

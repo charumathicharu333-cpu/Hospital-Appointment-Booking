@@ -9,3 +9,6 @@ matplotlib==3.11.2
 seaborn==0.13.2
 torch==2.15.0
 torchvision==0.29.2
+transformers==4.48.3
+sentencepiece==0.2.3
+huggingface-hub==0.36.2

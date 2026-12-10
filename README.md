@@ -419,3 +419,44 @@ The MNIST dataset and model checkpoint are excluded from Git using `.gitignore`.
 - Loading and normalizing the MNIST dataset.
 - Evaluating classification models using precision, recall, F1-score and confusion matrices.
 - Writing automated tests for machine learning components.
+
+## Day 12 - Task 2: Transformers Pipeline Usage
+
+### Overview
+Implemented a Hugging Face Transformers text-generation pipeline using the `google/flan-t5-small` pretrained model for hospital appointment reminder drafts.
+
+### Technologies
+- Python 3.11
+- Hugging Face Transformers
+- PyTorch
+- SentencePiece
+- JSON Configuration
+- Pytest
+
+### Features
+- Local CPU-based model execution
+- Lazy model loading
+- Appointment input validation
+- Maximum input token-length validation
+- Safe output validation and template fallback
+- Generation time measurement
+- Exception handling
+
+### Model Execution Results
+| Metric | Result |
+|---|---|
+| Model | google/flan-t5-small |
+| Device | CPU |
+| Generation time | 0.9282 seconds |
+| Output source | Template fallback |
+| Booking confirmed | No |
+
+### Testing
+- Transformers tests: 10 passed
+- Complete project tests: 68 passed
+
+### Safety
+Generated messages are drafts only. The system does not confirm hospital appointments. Unreliable model output is replaced with a safe template that preserves the supplied appointment details.
+
+### Report
+See `reports/transformers/day12_transformers_report.md` for implementation details, trade-offs, limitations, and future improvements.
