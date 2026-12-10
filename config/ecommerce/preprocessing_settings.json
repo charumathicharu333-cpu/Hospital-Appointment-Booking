@@ -1,0 +1,17 @@
+
+{
+    "dataset": {
+        "target_records": 10000,
+        "input_file": "data/ecommerce/products.csv",
+        "train_file": "data/ecommerce/train.csv",
+        "test_file": "data/ecommerce/test.csv",
+        "report_file": "reports/ecommerce/preprocessing_report.json"
+    },
+    "split": {
+        "test_size": 0.2,
+        "random_seed": 42
+    },
+    "outliers": {
+        "iqr_multiplier": 1.5
+    }
+}

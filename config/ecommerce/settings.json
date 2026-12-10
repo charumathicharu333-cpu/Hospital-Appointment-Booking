@@ -3,7 +3,7 @@
     "project_name": "Ecommerce Product Catalogue",
     "version": "1.1.0",
     "dataset": {
-        "target_records": 5000,
+"target_records": 10000,
         "random_seed": 42,
         "output_file": "data/ecommerce/products.csv"
     },

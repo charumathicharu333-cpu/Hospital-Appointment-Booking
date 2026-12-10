@@ -1,0 +1,46 @@
+{
+    "task": "Day 14 Pandas Data Pre-processing",
+    "input_records": 10000,
+    "training_records": 8000,
+    "testing_records": 2000,
+    "feature_columns": 31,
+    "original_missing_values": 200,
+    "missing_values_after_processing": 0,
+    "numeric_imputation_medians": {
+        "price": 50571.19,
+        "stock": 503.0,
+        "rating": 3.0
+    },
+    "categorical_imputation_values": {
+        "product_name": "Laptop Stand",
+        "category": "Sports",
+        "brand": "FitZone"
+    },
+    "outliers_detected_by_column": {
+        "price": 0,
+        "stock": 0,
+        "rating": 0
+    },
+    "iqr_bounds": {
+        "price": {
+            "lower": -50833.95750000002,
+            "upper": 150462.58250000002
+        },
+        "stock": {
+            "lower": -505.125,
+            "upper": 1507.875
+        },
+        "rating": {
+            "lower": -1.0,
+            "upper": 7.0
+        }
+    },
+    "encoding": "Pandas One-Hot Encoding",
+    "test_size": 0.2,
+    "random_seed": 42,
+    "execution_time_seconds": 0.079786,
+    "records_per_second": 125335.43,
+    "memory_before_mb": 137.14,
+    "memory_after_mb": 146.76,
+    "memory_change_mb": 9.62
+}
