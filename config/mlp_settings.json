@@ -1,0 +1,22 @@
+
+{
+    "model": {
+        "input_size": 784,
+        "hidden_size_1": 128,
+        "hidden_size_2": 64,
+        "output_size": 10,
+        "dropout": 0.2
+    },
+    "training": {
+        "batch_size": 64,
+        "epochs": 5,
+        "learning_rate": 0.001,
+        "random_seed": 42
+    },
+    "dataset": {
+        "name": "MNIST",
+        "download": true,
+        "normalize_mean": 0.1307,
+        "normalize_std": 0.3081
+    }
+}

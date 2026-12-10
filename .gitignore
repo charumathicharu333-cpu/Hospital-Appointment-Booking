@@ -25,3 +25,9 @@ env/
 
 # Generated machine learning models
 models/*.pkl
+
+# MNIST downloaded dataset
+data/mnist/
+
+# PyTorch model checkpoints
+models/*.pth

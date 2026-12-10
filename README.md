@@ -292,3 +292,130 @@ create_sentiment_dataset.py
 - Restricts configured file paths to the project directory.
 - Keeps the trained model artifact out of Git.
 - Does not use feedback for medical decisions.
+
+
+---
+
+## Day 12 - PyTorch Multilayer Perceptron for MNIST Digit Classification
+
+### Project Overview
+
+Implemented a Multilayer Perceptron (MLP) using PyTorch to classify handwritten digits from the MNIST dataset.
+
+The model accepts 28 × 28 grayscale images and predicts one of ten digit classes (0–9).
+
+### Model Architecture
+
+| Layer | Configuration |
+|---|---|
+| Input | 784 features |
+| Hidden Layer 1 | 128 neurons + ReLU |
+| Dropout | 0.2 |
+| Hidden Layer 2 | 64 neurons + ReLU |
+| Dropout | 0.2 |
+| Output | 10 classes |
+
+**Total trainable parameters:** 109,386
+
+### Training Configuration
+
+- Dataset: MNIST
+- Training samples: 60,000
+- Testing samples: 10,000
+- Batch size: 64
+- Epochs: 5
+- Optimizer: Adam
+- Learning rate: 0.001
+- Loss function: Cross-Entropy Loss
+- Random seed: 42
+- Device: CPU
+
+### Model Performance
+
+| Metric | Result |
+|---|---:|
+| Test Accuracy | 97.50% |
+| Macro Precision | 97.51% |
+| Macro Recall | 97.48% |
+| Macro F1-Score | 97.49% |
+| Correct Predictions | 9,750 / 10,000 |
+
+### Prediction Examples
+
+| Test Image Index | Actual Digit | Predicted Digit |
+|---|---:|---:|
+| 0 | 7 | 7 |
+| 100 | 6 | 6 |
+
+Both example predictions were correct.
+
+### Automated Testing
+
+- Day 12 MLP tests: 19 passed.
+- Complete repository tests: 58 passed.
+- Model architecture and input validation tested.
+- Dataset configuration tested.
+- Evaluation metrics tested.
+- Prediction input validation tested.
+
+### How to Run
+
+Install dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+Train the model:
+
+```bash
+python -m src.mlp.train
+```
+
+Evaluate the model:
+
+```bash
+python -m src.mlp.evaluate
+```
+
+Predict a digit:
+
+```bash
+python -m src.mlp.predict --index 0
+```
+
+Run MLP tests:
+
+```bash
+python -m pytest tests/mlp -v
+```
+
+Run all repository tests:
+
+```bash
+python -m pytest -v
+```
+
+Run the complete Day 12 pipeline on Windows:
+
+```cmd
+run_day12.bat
+```
+
+### Generated Files
+
+- Model checkpoint: `models/mnist_mlp.pth`
+- Training history: `reports/day12_training_history.json`
+- Evaluation results: `reports/day12_evaluation.json`
+- Detailed project report: `reports/day12_mlp_report.md`
+
+The MNIST dataset and model checkpoint are excluded from Git using `.gitignore`. The dataset is downloaded automatically when required, and the model checkpoint is generated locally during training.
+
+### Key Learning Outcomes
+
+- Building neural networks using PyTorch.
+- Understanding forward propagation and nonlinear activation.
+- Training an MLP with Adam and Cross-Entropy Loss.
+- Loading and normalizing the MNIST dataset.
+- Evaluating classification models using precision, recall, F1-score and confusion matrices.
+- Writing automated tests for machine learning components.

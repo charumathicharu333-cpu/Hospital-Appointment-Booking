@@ -1,0 +1,36 @@
+{
+    "history": [
+        {
+            "epoch": 1,
+            "loss": 0.34143,
+            "accuracy": 89.61,
+            "time_seconds": 24.11
+        },
+        {
+            "epoch": 2,
+            "loss": 0.16578,
+            "accuracy": 95.05,
+            "time_seconds": 23.42
+        },
+        {
+            "epoch": 3,
+            "loss": 0.13398,
+            "accuracy": 95.95,
+            "time_seconds": 24.61
+        },
+        {
+            "epoch": 4,
+            "loss": 0.11446,
+            "accuracy": 96.54,
+            "time_seconds": 23.69
+        },
+        {
+            "epoch": 5,
+            "loss": 0.10022,
+            "accuracy": 96.92,
+            "time_seconds": 24.32
+        }
+    ],
+    "total_training_time_seconds": 120.15,
+    "device": "cpu"
+}
