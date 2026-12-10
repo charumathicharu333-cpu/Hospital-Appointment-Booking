@@ -1,0 +1,35 @@
+{
+    "project_name": "Ecommerce Product Catalogue",
+    "version": "1.0.0",
+    "dataset": {
+        "target_records": 5000,
+        "random_seed": 42,
+        "output_file": "data/ecommerce/products.csv"
+    },
+    "processing": {
+        "remove_duplicates": true,
+        "handle_missing_values": true,
+        "validate_prices": true,
+        "validate_stock": true
+    },
+    "validation": {
+        "minimum_price": 0.01,
+        "maximum_price": 1000000,
+        "minimum_stock": 0,
+        "maximum_stock": 100000
+    },
+    "performance": {
+        "measure_execution_time": true,
+        "measure_memory_usage": true
+    },
+    "categories": [
+        "Electronics",
+        "Clothing",
+        "Books",
+        "Home",
+        "Beauty",
+        "Sports",
+        "Toys",
+        "Groceries"
+    ]
+}

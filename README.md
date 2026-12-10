@@ -460,3 +460,50 @@ Generated messages are drafts only. The system does not confirm hospital appoint
 
 ### Report
 See `reports/transformers/day12_transformers_report.md` for implementation details, trade-offs, limitations, and future improvements.
+
+
+---
+
+# Day 13 - E-commerce Product Catalogue
+
+A Python-based product catalogue processing system using Pandas and JupyterLab.
+
+## Features
+- Generate 5,000 product records.
+- Clean missing values and duplicate records.
+- Validate prices and stock.
+- Measure execution time and memory usage.
+- Generate JSON performance reports.
+- Automated pytest testing.
+- One-command execution.
+
+## Technologies
+Python 3.11, Conda, JupyterLab, Pandas, NumPy, Matplotlib, Seaborn, Pytest.
+
+## Execution
+
+```cmd
+conda activate E:\conda-envs\ecommerce-day13
+scripts\ecommerce\run_all.bat
+```
+
+## Performance Results
+
+| Metric | Result |
+|---|---:|
+| Products processed | 5,000 |
+| Cleaned records | 5,000 |
+| Missing values remaining | 0 |
+| Duplicate IDs | 0 |
+| Pipeline execution | 0.01865 seconds |
+| Tests passed | 8/8 |
+
+## Testing
+
+```cmd
+python -m pytest tests\ecommerce -v
+```
+
+## Documentation
+
+See `docs/ecommerce/DESIGN_NOTES.md`.

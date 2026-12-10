@@ -1,0 +1,12 @@
+{
+    "original_records": 5000,
+    "cleaned_records": 5000,
+    "removed_records": 0,
+    "missing_values_after_cleaning": 0,
+    "duplicate_product_ids": 0,
+    "execution_time_seconds": 0.01865,
+    "records_per_second": 268100.83,
+    "memory_before_mb": 65.38,
+    "memory_after_mb": 67.38,
+    "memory_change_mb": 2.0
+}
