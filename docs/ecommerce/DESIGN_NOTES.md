@@ -137,3 +137,47 @@ Current result: 8 tests passed.
 \- Support larger datasets using chunk processing.
 
 \- Add a dashboard for catalogue analysis.
+
+
+## Day 13 - NumPy Vector Calculations
+
+### Objective
+Implement efficient NumPy operations for an
+e-commerce catalogue containing 5,000 products.
+
+### Implementation
+- Vectorized discount calculations.
+- Inventory value calculations.
+- NumPy dot product.
+- Feature standardization.
+- 3x3 linear algebra transformation.
+- Three-dimensional tensor operations.
+- Repeated performance benchmarking.
+
+### Dataset
+- Records: 5,000
+- Features: Price, Stock, Rating
+- Input: products.csv
+
+### Performance
+- Benchmark runs: 10
+- Warm-up runs: 2
+- Minimum execution time: 0.00039820 seconds
+- Average execution time: 0.00045727 seconds
+- Median execution time: 0.00043155 seconds
+- Maximum execution time: 0.00059560 seconds
+- Memory change: 0.01 MB
+
+### Testing
+20 existing tests passed.
+Additional 5,000-record and edge-case tests are
+included in the Day 13 testing stage.
+
+### Design Decision
+NumPy vectorization was selected instead of
+Python-level loops to perform numerical operations
+efficiently.
+
+### Limitations
+Benchmark timings depend on hardware, Python,
+NumPy version and system load.

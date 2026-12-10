@@ -1,0 +1,24 @@
+{
+    "project": "Ecommerce Product Catalogue",
+    "benchmark_type": "NumPy vector calculations",
+    "records_processed": 5000,
+    "warmup_runs": 2,
+    "benchmark_runs": 10,
+    "execution_time_seconds": {
+        "minimum": 0.0003982,
+        "maximum": 0.0005956,
+        "average": 0.00045727,
+        "median": 0.00043155,
+        "standard_deviation": 5.911e-05
+    },
+    "records_per_second": 11586140.7,
+    "memory_before_mb": 92.95,
+    "memory_after_mb": 92.96,
+    "memory_change_mb": 0.01,
+    "numpy_version": "2.5.3",
+    "pandas_version": "3.0.6",
+    "python_version": "3.14.6",
+    "average_price": 49887.151594,
+    "total_inventory_value": 125181127274.12001,
+    "status": "completed"
+}
