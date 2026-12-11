@@ -1,0 +1,74 @@
+{
+    "project": "E-commerce Sentiment Classification",
+    "algorithm": "TF-IDF + LinearSVC",
+    "dataset_records": 15000,
+    "training_records": 12000,
+    "testing_records": 3000,
+    "class_distribution": {
+        "positive": 6000,
+        "negative": 5250,
+        "neutral": 3750
+    },
+    "accuracy": 1.0,
+    "metrics": {
+        "negative": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 1050.0
+        },
+        "neutral": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 750.0
+        },
+        "positive": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 1200.0
+        },
+        "accuracy": 1.0,
+        "macro avg": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 3000.0
+        },
+        "weighted avg": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 3000.0
+        }
+    },
+    "confusion_matrix": [
+        [
+            1050,
+            0,
+            0
+        ],
+        [
+            0,
+            750,
+            0
+        ],
+        [
+            0,
+            0,
+            1200
+        ]
+    ],
+    "confusion_matrix_labels": [
+        "negative",
+        "neutral",
+        "positive"
+    ],
+    "timings_seconds": {
+        "training": 0.26094,
+        "evaluation": 0.025688,
+        "total_execution": 0.416677
+    },
+    "model_path": "models\\ecommerce\\sentiment_model.joblib"
+}

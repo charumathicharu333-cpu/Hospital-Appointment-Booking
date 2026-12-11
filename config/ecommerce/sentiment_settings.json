@@ -1,0 +1,32 @@
+
+{
+    "dataset": {
+        "target_records": 15000,
+        "random_seed": 42,
+        "positive_ratio": 0.40,
+        "negative_ratio": 0.35,
+        "neutral_ratio": 0.25
+    },
+    "preprocessing": {
+        "lowercase": true,
+        "remove_stop_words": "english",
+        "max_features": 10000,
+        "ngram_range": [1, 2],
+        "min_df": 2
+    },
+    "model": {
+        "algorithm": "LinearSVC",
+        "C": 1.0,
+        "max_iter": 2000,
+        "random_state": 42
+    },
+    "training": {
+        "test_size": 0.20,
+        "stratify": true
+    },
+    "paths": {
+        "input": "data/ecommerce/product_reviews.csv",
+        "model": "models/ecommerce/sentiment_model.joblib",
+        "report": "reports/ecommerce/sentiment_report.json"
+    }
+}

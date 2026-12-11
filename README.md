@@ -559,3 +559,52 @@ Run the complete regression workflow:
 ```cmd
 scripts\ecommerce\run_regression.bat
 ```
+
+
+## Day 15 – E-commerce Sentiment Classification
+
+### Objective
+Built a machine learning system to classify e-commerce product reviews into:
+- Positive
+- Negative
+- Neutral
+
+### Technologies
+- Python
+- Pandas
+- Scikit-learn
+- TF-IDF Vectorizer
+- LinearSVC
+- Pytest
+- Bandit
+
+### Dataset
+- Total reviews: 15,000
+- Training reviews: 12,000
+- Testing reviews: 3,000
+- Dataset: Synthetically generated product reviews
+
+### Model Performance
+- Test accuracy: 100%
+- Precision: 1.00
+- Recall: 1.00
+- F1-score: 1.00
+
+**Note:** The dataset uses predefined synthetic review templates. These results do not establish real-world performance. Testing with diverse, independently collected customer reviews is required.
+
+### Run the Project
+
+```bash
+python -m src.ecommerce.generate_reviews
+python -m src.ecommerce.sentiment
+```
+
+### Validation
+- Full project tests: 138 passed
+- Bandit security scan: No issues identified
+
+### Output Files
+- `data/ecommerce/product_reviews.csv`
+- `models/ecommerce/sentiment_model.joblib`
+- `reports/ecommerce/sentiment_report.json`
+- `docs/ecommerce/SENTIMENT_DESIGN_NOTES.md`
