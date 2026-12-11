@@ -1,0 +1,26 @@
+
+{
+  "input_files": [
+    "data/ecommerce/train.csv",
+    "data/ecommerce/test.csv"
+  ],
+  "output_directory": "outputs/ecommerce/charts",
+  "report_file": "reports/ecommerce/visualization_report.json",
+  "expected_records": 10000,
+  "minimum_records": 10000,
+  "numeric_features": [
+    "price",
+    "stock",
+    "rating"
+  ],
+  "charts": {
+    "correlation_heatmap": true,
+    "feature_correlation": true,
+    "distribution_curves": true,
+    "dpi": 150,
+    "figure_size": [10, 7]
+  },
+  "performance": {
+    "measure_execution_time": true
+  }
+}
