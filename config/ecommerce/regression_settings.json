@@ -1,0 +1,20 @@
+
+{
+    "project_name": "Ecommerce Product Price Regression",
+    "target_column": "price",
+    "feature_columns": [
+        "product_name",
+        "category",
+        "stock",
+        "rating",
+        "brand"
+    ],
+    "test_size": 0.2,
+    "random_state": 42,
+    "expected_records": 15000,
+    "input_file": "data/ecommerce/products.csv",
+    "model_file": "models/ecommerce/linear_regression.joblib",
+    "report_file": "reports/ecommerce/regression_report.json",
+    "minimum_records": 100,
+    "maximum_missing_fraction": 0.5
+}

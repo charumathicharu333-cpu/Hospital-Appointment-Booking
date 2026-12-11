@@ -31,3 +31,7 @@ data/mnist/
 
 # PyTorch model checkpoints
 models/*.pth
+
+# Scikit-Learn and Joblib model artifacts
+models/**/*.joblib
+*.joblib

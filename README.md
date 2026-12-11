@@ -507,3 +507,55 @@ python -m pytest tests\ecommerce -v
 ## Documentation
 
 See `docs/ecommerce/DESIGN_NOTES.md`.
+
+## Day 15 – Scikit-Learn Linear Regression
+
+### Project Overview
+Implemented a Linear Regression model to predict e-commerce product prices using Scikit-Learn.
+
+### Dataset
+- Total records: 15,000
+- Training records: 12,000
+- Testing records: 3,000
+- Target variable: `price`
+- Input features: product name, category, stock, rating and brand
+
+### Machine Learning Pipeline
+- Missing-value imputation
+- Numerical feature scaling
+- Categorical feature encoding
+- Linear Regression training
+- Model evaluation and performance measurement
+
+### Evaluation Results
+
+| Metric | Result |
+|---|---:|
+| MSE | 858587061.3379 |
+| RMSE | 29301.6563 |
+| MAE | 25539.5050 |
+| R² | -0.0028 |
+
+### Performance
+- Training time: 0.095725 seconds
+- Prediction time: 0.007153 seconds
+- Total execution time: 0.107165 seconds
+
+### Testing
+10 regression tests passed, covering input validation, missing values, edge cases, model training and report generation.
+
+### Generated Artifacts
+- `models/ecommerce/linear_regression.joblib`
+- `reports/ecommerce/regression_report.json`
+- `reports/ecommerce/tradeoffs_report.md`
+- `docs/ecommerce/REGRESSION_DESIGN_NOTES.md`
+
+### Limitation
+The synthetic dataset generates product prices independently of the selected features. The negative R² score indicates that this model does not predict prices effectively with the current data.
+
+### Execution
+Run the complete regression workflow:
+
+```cmd
+scripts\ecommerce\run_regression.bat
+```

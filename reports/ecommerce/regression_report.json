@@ -1,0 +1,28 @@
+{
+    "project": "Ecommerce Product Price Regression",
+    "algorithm": "Linear Regression",
+    "target": "price",
+    "total_records": 15000,
+    "training_records": 12000,
+    "testing_records": 3000,
+    "feature_columns": [
+        "product_name",
+        "category",
+        "stock",
+        "rating",
+        "brand"
+    ],
+    "missing_values_in_dataset": 300,
+    "metrics": {
+        "mse": 858587061.3378915,
+        "rmse": 29301.656290010153,
+        "mae": 25539.504972046394,
+        "r2_score": -0.0028202875868201804
+    },
+    "timing_seconds": {
+        "training": 0.09572519990615547,
+        "prediction": 0.007153300102800131,
+        "total": 0.10716500016860664
+    },
+    "model_file": "models/ecommerce/linear_regression.joblib"
+}
