@@ -1,0 +1,36 @@
+
+{
+  "project": {
+    "name": "ecommerce_mnist_mlp",
+    "version": "1.0.0",
+    "seed": 42
+  },
+  "dataset": {
+    "name": "MNIST",
+    "data_root": "data/mnist",
+    "train_samples": 20000,
+    "test_samples": 10000,
+    "download": true,
+    "normalize_mean": 0.1307,
+    "normalize_std": 0.3081
+  },
+  "model": {
+    "input_size": 784,
+    "hidden_sizes": [128, 64],
+    "output_size": 10,
+    "dropout": 0.2
+  },
+  "training": {
+    "epochs": 5,
+    "batch_size": 128,
+    "learning_rate": 0.001,
+    "optimizer": "Adam",
+    "loss": "CrossEntropyLoss",
+    "device": "cpu",
+    "num_workers": 0
+  },
+  "output": {
+    "model_path": "models/ecommerce/mnist_mlp.pth",
+    "report_path": "reports/ecommerce/mlp_report.json"
+  }
+}

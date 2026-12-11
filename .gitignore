@@ -35,3 +35,6 @@ models/*.pth
 # Scikit-Learn and Joblib model artifacts
 models/**/*.joblib
 *.joblib
+
+# Nested PyTorch model checkpoints
+models/**/*.pth

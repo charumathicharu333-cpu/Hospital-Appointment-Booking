@@ -1,0 +1,181 @@
+{
+    "project": "Day 16 - E-commerce MNIST MLP",
+    "dataset": "MNIST",
+    "training_records": 20000,
+    "test_records": 10000,
+    "epochs": 5,
+    "batch_size": 128,
+    "model_parameters": 109386,
+    "architecture": {
+        "input": 784,
+        "hidden": [
+            128,
+            64
+        ],
+        "output": 10,
+        "dropout": 0.2
+    },
+    "epoch_history": [
+        {
+            "epoch": 1,
+            "loss": 0.6638893347263336,
+            "accuracy": 0.79615
+        },
+        {
+            "epoch": 2,
+            "loss": 0.288457466506958,
+            "accuracy": 0.9136
+        },
+        {
+            "epoch": 3,
+            "loss": 0.2175531744480133,
+            "accuracy": 0.934
+        },
+        {
+            "epoch": 4,
+            "loss": 0.18668039367198944,
+            "accuracy": 0.94385
+        },
+        {
+            "epoch": 5,
+            "loss": 0.15230633759498596,
+            "accuracy": 0.953
+        }
+    ],
+    "final_training_loss": 0.15230633759498596,
+    "final_training_accuracy": 0.953,
+    "training_time_seconds": 26.321220699930564,
+    "training_records_processed": 100000,
+    "training_records_per_second": 3799.215892759252,
+    "test_loss": 0.1325322454035282,
+    "accuracy": 0.9602,
+    "correct_predictions": 9602,
+    "total_records": 10000,
+    "confusion_matrix": [
+        [
+            970,
+            0,
+            1,
+            1,
+            0,
+            3,
+            3,
+            1,
+            1,
+            0
+        ],
+        [
+            0,
+            1118,
+            3,
+            4,
+            0,
+            2,
+            2,
+            0,
+            6,
+            0
+        ],
+        [
+            7,
+            2,
+            978,
+            10,
+            5,
+            0,
+            6,
+            10,
+            14,
+            0
+        ],
+        [
+            1,
+            0,
+            11,
+            963,
+            0,
+            16,
+            0,
+            8,
+            10,
+            1
+        ],
+        [
+            1,
+            0,
+            3,
+            0,
+            935,
+            0,
+            14,
+            1,
+            2,
+            26
+        ],
+        [
+            4,
+            1,
+            0,
+            6,
+            1,
+            863,
+            10,
+            0,
+            5,
+            2
+        ],
+        [
+            12,
+            3,
+            0,
+            1,
+            7,
+            12,
+            921,
+            0,
+            2,
+            0
+        ],
+        [
+            2,
+            8,
+            15,
+            6,
+            1,
+            1,
+            0,
+            982,
+            0,
+            13
+        ],
+        [
+            4,
+            2,
+            3,
+            9,
+            4,
+            11,
+            6,
+            4,
+            928,
+            3
+        ],
+        [
+            5,
+            4,
+            0,
+            14,
+            10,
+            11,
+            1,
+            11,
+            9,
+            944
+        ]
+    ],
+    "evaluation_time_seconds": 2.0131328999996185,
+    "records_per_second": 4967.381934894559,
+    "model_path": "models\\ecommerce\\mnist_mlp.pth",
+    "model_size_bytes": 440341,
+    "total_pipeline_time_seconds": 28.516047099838033
+}
