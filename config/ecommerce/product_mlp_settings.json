@@ -1,0 +1,36 @@
+
+{
+  "project": {
+    "name": "ecommerce_product_category_mlp",
+    "version": "1.0.0",
+    "seed": 42
+  },
+  "dataset": {
+    "path": "data/ecommerce/products_labeled.csv",
+    "test_size": 0.2,
+    "target_column": "category",
+    "numeric_features": [
+      "price",
+      "stock",
+      "rating"
+    ],
+    "categorical_features": [
+      "product_name",
+      "brand"
+    ]
+  },
+  "model": {
+    "hidden_sizes": [64, 32],
+    "dropout": 0.2
+  },
+  "training": {
+    "epochs": 30,
+    "batch_size": 128,
+    "learning_rate": 0.001,
+    "device": "cpu"
+  },
+  "output": {
+    "model_path": "models/ecommerce/product_category_mlp.pth",
+    "report_path": "reports/ecommerce/product_mlp_report.json"
+  }
+}

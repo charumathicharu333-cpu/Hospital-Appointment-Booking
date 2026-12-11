@@ -608,3 +608,140 @@ python -m src.ecommerce.sentiment
 - `models/ecommerce/sentiment_model.joblib`
 - `reports/ecommerce/sentiment_report.json`
 - `docs/ecommerce/SENTIMENT_DESIGN_NOTES.md`
+
+---
+
+# Day 16 – PyTorch Multilayer Perceptron: E-commerce Product Category Classification
+
+## Project Overview
+
+Developed a Multilayer Perceptron (MLP) using PyTorch to classify e-commerce products into eight categories based on product information.
+
+The model uses product name, brand, price, stock and rating as input features.
+
+## Dataset
+
+- Total records: 15,000
+- Training records: 12,000
+- Testing records: 3,000
+- Categories: 8
+- Product names: 48
+- Numerical features: Price, Stock and Rating
+- Categorical features: Product Name and Brand
+- Missing values: Handled through preprocessing.
+
+**Dataset note:** The Day 16 dataset is synthetically generated for educational model-training purposes. Product names are assigned to predefined categories. The original `products.csv` dataset is preserved separately.
+
+## Model Architecture
+
+| Layer | Configuration |
+|---|---|
+| Input Layer | 60 features |
+| Hidden Layer 1 | 64 neurons + ReLU |
+| Dropout | 0.2 |
+| Hidden Layer 2 | 32 neurons + ReLU |
+| Dropout | 0.2 |
+| Output Layer | 8 categories |
+
+## Training Configuration
+
+- Framework: PyTorch
+- Optimizer: Adam
+- Loss Function: Cross-Entropy Loss
+- Learning Rate: 0.001
+- Batch Size: 128
+- Epochs: 30
+- Device: CPU
+- Random Seed: 42
+
+## Model Evaluation Results
+
+| Metric | Result |
+|---|---:|
+| Test Accuracy | 100.00% |
+| Test Samples | 3,000 |
+| Correct Predictions | 3,000 |
+| Incorrect Predictions | 0 |
+| Macro Precision | 1.00 |
+| Macro Recall | 1.00 |
+| Macro F1-Score | 1.00 |
+
+All eight categories achieved an F1-score of 1.00 on the generated test dataset.
+
+**Limitation:** The high accuracy reflects the controlled synthetic dataset, where product names uniquely identify categories. It should not be interpreted as guaranteed performance on real-world product catalogues.
+
+## Technologies Used
+
+- Python 3.11
+- PyTorch
+- Pandas
+- NumPy
+- Scikit-learn
+- Pytest
+
+## Project Features
+
+- Synthetic e-commerce dataset generation.
+- Numerical feature scaling.
+- Categorical feature encoding.
+- Missing-value handling.
+- PyTorch MLP architecture.
+- Model training and evaluation.
+- Classification report and confusion matrix.
+- Model checkpoint saving.
+- JSON evaluation report.
+- Automated unit testing.
+
+## How to Run
+
+Generate the dataset:
+
+```cmd
+python -m src.ecommerce.generate_data
+```
+
+Train the MLP:
+
+```cmd
+python -m src.ecommerce.train_product_mlp
+```
+
+Run Day 16 tests:
+
+```cmd
+python -m pytest tests/ecommerce/test_product_mlp.py -v
+```
+
+Run all project tests:
+
+```cmd
+python -m pytest -v
+```
+
+## Generated Files
+
+- Dataset: `data/ecommerce/products_labeled.csv`
+- Model: `models/ecommerce/product_category_mlp.pth`
+- Evaluation report: `reports/ecommerce/product_mlp_report.json`
+- Configuration: `config/ecommerce/product_mlp_settings.json`
+- Model implementation: `src/ecommerce/product_mlp.py`
+- Preprocessing: `src/ecommerce/product_preprocessing.py`
+- Training script: `src/ecommerce/train_product_mlp.py`
+- Tests: `tests/ecommerce/test_product_mlp.py`
+
+## Testing
+
+Day 16 automated tests: **8 passed**.
+
+Tests cover model output shape, invalid inputs, model validation, preprocessing, missing values and required dataset columns.
+
+## Learning Outcomes
+
+- Understanding Multilayer Perceptrons.
+- Building neural networks using PyTorch.
+- Applying forward propagation and ReLU activation.
+- Training classification models with Adam.
+- Using Cross-Entropy Loss.
+- Encoding categorical product features.
+- Evaluating classification performance.
+- Writing automated tests for machine learning projects.

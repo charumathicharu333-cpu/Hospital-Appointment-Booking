@@ -1,0 +1,317 @@
+{
+    "project": "ecommerce_product_category_mlp",
+    "dataset": "data/ecommerce/products_labeled.csv",
+    "total_samples": 15000,
+    "training_samples": 12000,
+    "testing_samples": 3000,
+    "input_features": 60,
+    "categories": [
+        "Beauty",
+        "Books",
+        "Clothing",
+        "Electronics",
+        "Groceries",
+        "Home",
+        "Sports",
+        "Toys"
+    ],
+    "test_accuracy": 1.0,
+    "classification_report": {
+        "Beauty": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 386.0
+        },
+        "Books": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 384.0
+        },
+        "Clothing": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 381.0
+        },
+        "Electronics": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 374.0
+        },
+        "Groceries": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 365.0
+        },
+        "Home": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 375.0
+        },
+        "Sports": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 367.0
+        },
+        "Toys": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 368.0
+        },
+        "accuracy": 1.0,
+        "macro avg": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 3000.0
+        },
+        "weighted avg": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 3000.0
+        }
+    },
+    "confusion_matrix": [
+        [
+            386,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        [
+            0,
+            384,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        [
+            0,
+            0,
+            381,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        [
+            0,
+            0,
+            0,
+            374,
+            0,
+            0,
+            0,
+            0
+        ],
+        [
+            0,
+            0,
+            0,
+            0,
+            365,
+            0,
+            0,
+            0
+        ],
+        [
+            0,
+            0,
+            0,
+            0,
+            0,
+            375,
+            0,
+            0
+        ],
+        [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            367,
+            0
+        ],
+        [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            368
+        ]
+    ],
+    "training_history": [
+        {
+            "epoch": 1,
+            "loss": 1.99894,
+            "accuracy": 0.32375
+        },
+        {
+            "epoch": 2,
+            "loss": 0.875574,
+            "accuracy": 0.934083
+        },
+        {
+            "epoch": 3,
+            "loss": 0.097604,
+            "accuracy": 0.997333
+        },
+        {
+            "epoch": 4,
+            "loss": 0.034015,
+            "accuracy": 0.999417
+        },
+        {
+            "epoch": 5,
+            "loss": 0.018893,
+            "accuracy": 0.999417
+        },
+        {
+            "epoch": 6,
+            "loss": 0.01257,
+            "accuracy": 0.999333
+        },
+        {
+            "epoch": 7,
+            "loss": 0.009204,
+            "accuracy": 0.999583
+        },
+        {
+            "epoch": 8,
+            "loss": 0.00663,
+            "accuracy": 0.999833
+        },
+        {
+            "epoch": 9,
+            "loss": 0.005631,
+            "accuracy": 0.999583
+        },
+        {
+            "epoch": 10,
+            "loss": 0.004377,
+            "accuracy": 0.999917
+        },
+        {
+            "epoch": 11,
+            "loss": 0.003876,
+            "accuracy": 0.99975
+        },
+        {
+            "epoch": 12,
+            "loss": 0.003314,
+            "accuracy": 0.999667
+        },
+        {
+            "epoch": 13,
+            "loss": 0.00245,
+            "accuracy": 1.0
+        },
+        {
+            "epoch": 14,
+            "loss": 0.002049,
+            "accuracy": 1.0
+        },
+        {
+            "epoch": 15,
+            "loss": 0.002363,
+            "accuracy": 0.999833
+        },
+        {
+            "epoch": 16,
+            "loss": 0.001785,
+            "accuracy": 1.0
+        },
+        {
+            "epoch": 17,
+            "loss": 0.001602,
+            "accuracy": 0.999917
+        },
+        {
+            "epoch": 18,
+            "loss": 0.001397,
+            "accuracy": 0.999833
+        },
+        {
+            "epoch": 19,
+            "loss": 0.001353,
+            "accuracy": 1.0
+        },
+        {
+            "epoch": 20,
+            "loss": 0.000948,
+            "accuracy": 0.999917
+        },
+        {
+            "epoch": 21,
+            "loss": 0.000944,
+            "accuracy": 1.0
+        },
+        {
+            "epoch": 22,
+            "loss": 0.001126,
+            "accuracy": 0.999917
+        },
+        {
+            "epoch": 23,
+            "loss": 0.001028,
+            "accuracy": 0.999833
+        },
+        {
+            "epoch": 24,
+            "loss": 0.000893,
+            "accuracy": 1.0
+        },
+        {
+            "epoch": 25,
+            "loss": 0.000671,
+            "accuracy": 0.999917
+        },
+        {
+            "epoch": 26,
+            "loss": 0.000621,
+            "accuracy": 1.0
+        },
+        {
+            "epoch": 27,
+            "loss": 0.000718,
+            "accuracy": 1.0
+        },
+        {
+            "epoch": 28,
+            "loss": 0.000949,
+            "accuracy": 0.999833
+        },
+        {
+            "epoch": 29,
+            "loss": 0.000759,
+            "accuracy": 1.0
+        },
+        {
+            "epoch": 30,
+            "loss": 0.000568,
+            "accuracy": 1.0
+        }
+    ],
+    "model_path": "models\\ecommerce\\product_category_mlp.pth"
+}
